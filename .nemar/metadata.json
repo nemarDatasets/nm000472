@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "AIIsOutThere-2026-example",
-  "description": "A stereo-EEG (sEEG) recording from one patient undergoing clinical intracranial monitoring, containing a clinically confirmed seizure with bilateral tonic-clonic evolution. The recording comprises 100 sEEG contacts across 12 electrodes plus 2 marker inputs, sampled at 256 Hz over about 3.9 hours. Annotations mark the clinical onset and seizure. The data are a BIDS (iEEG-BIDS) conversion of a publicly shared Zenodo deposit.",
-  "methods_description": "Clinical sEEG recorded as EDF+ at 256 Hz (102 signals, 16-bit, about 3.92 h). The original EDF+ file was copied byte-identically into iEEG-BIDS, with channels, events and electrodes sidecars derived from its header and annotations. No signal processing was applied.",
+  "description": "A single-patient stereo-EEG (sEEG) recording acquired during clinical intracranial monitoring, containing one clinically confirmed seizure with bilateral tonic-clonic evolution. The recording comprises 100 sEEG contacts across 12 electrodes plus 2 marker channels sampled at 256 Hz over roughly 3.9 hours. The data are a BIDS (iEEG-BIDS) conversion of an openly shared Zenodo record, with annotations of clinical onset and seizure events.",
+  "methods_description": "The original EDF+ file was copied byte-identically into iEEG-BIDS, with channels, events and electrodes sidecars derived from its header and annotations. Recording: 102 signals (100 sEEG contacts, 2 marker inputs) at 256 Hz, 16-bit, physical range +-3200 uV, 3.92 h. No signal processing was applied. The MRI (T1/T2 with implanted electrodes) is not included because it is not defaced.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,6 @@
     },
     {
       "term": "high-frequency oscillations"
-    },
-    {
-      "term": "iEEG-BIDS"
     }
   ],
   "related_identifiers": [
@@ -61,8 +58,7 @@
     ".json",
     ".md",
     ".py",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "4c0909fe83ac70fd68984513224af131bf9b31535b978a04267d8133510925a7"
+  "source_hash": "b938b021553cc51b82f2a132e87f01ce07f0998189797db431b32d2675ea6f08"
 }
